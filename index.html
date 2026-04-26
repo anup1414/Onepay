@@ -2,7 +2,7 @@
 <html lang="ur">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <title>OnePay – USDT to INR | India's #1 Exchange</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -201,6 +201,20 @@ nav{
 .sup-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.2);}
 .sup-link.tg{background:linear-gradient(135deg,#0088cc,#00b4d8);color:#fff;}
 
+/* INVITE BLOCK - special section */
+.invite-code-block{background:var(--surface);border-radius:24px;padding:32px 28px;margin:50px auto 0;border:2px solid rgba(16,185,129,0.4);box-shadow:0 20px 38px rgba(26,86,219,0.16);position:relative;overflow:hhidden;transition:all 0.2s;}
+.invite-code-block .glow{position:absolute;top:-2px;left:-2px;right:-2px;bottom:-2px;background:linear-gradient(135deg,var(--green),var(--accent),var(--b1));border-radius:26px;z-index:-1;opacity:0.6;filter:blur(6px);}
+.invite-header{display:flex;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap;}
+.invite-header .badge-free{background:linear-gradient(135deg,#10b981,#34d399);color:#fff;padding:5px 18px;border-radius:40px;font-weight:800;font-size:0.75rem;letter-spacing:0.05em;}
+.invite-code-block h3{font-family:'Syne',sans-serif;color:var(--b1);font-size:1.4rem;font-weight:800;}
+.invite-code-block .highlight{color:var(--green);font-weight:800;}
+.code-container{display:flex;align-items:center;justify-content:space-between;background:var(--bg2);border-radius:18px;padding:12px 20px;margin:20px 0;border:1px solid var(--border);}
+.code-container span{font-family:'Space Grotesk',monospace;font-size:1.5rem;font-weight:800;letter-spacing:2px;color:var(--b2);}
+.copy-btn{background:linear-gradient(135deg,var(--b1),var(--accent));border:none;padding:8px 24px;border-radius:40px;color:#fff;font-weight:700;cursor:pointer;transition:0.2s;font-size:0.85rem;}
+.copy-btn:hover{transform:scale(1.02);box-shadow:0 4px 12px rgba(26,86,219,0.4);}
+.invite-note{background:#eef2ff;border-radius:16px;padding:12px 18px;display:flex;align-items:center;gap:12px;font-size:0.85rem;color:var(--text2);font-weight:500;}
+.invite-note .emoji-big{font-size:1.3rem;}
+
 /* JOIN CTA */
 #join{position:relative;z-index:1;text-align:center;padding:90px 5%;background:var(--bg);overflow:hidden;}
 #join::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(59,130,246,0.07) 0%,transparent 70%);pointer-events:none;}
@@ -244,54 +258,26 @@ footer{position:relative;z-index:1;background:var(--text);color:#fff;padding:46p
   .hamburger{display:flex;}
   .proof-grid{grid-template-columns:1fr 1fr;}
   .footer-inner{flex-direction:column;}
+  .code-container{flex-direction:column;gap:12px;}
 }
 @media(max-width:480px){.proof-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
 
-<!-- NAV -->
+<!-- NAV (unchanged) -->
 <nav>
-  <div class="nav-logo">
-    <a href="#home"><img src="https://i.ibb.co/99sczMNx/x.jpg" alt="OnePay"></a>
-  </div>
+  <div class="nav-logo"><a href="#home"><img src="https://i.ibb.co/99sczMNx/x.jpg" alt="OnePay"></a></div>
   <ul class="nav-links" id="navLinks">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#how">How It Works</a></li>
-    <li><a href="#profit">Profit</a></li>
-    <li><a href="#benefits">Benefits</a></li>
-    <li><a href="#proof">Proof</a></li>
-    <li><a href="#support">Support</a></li>
+    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#how">How It Works</a></li><li><a href="#profit">Profit</a></li><li><a href="#benefits">Benefits</a></li><li><a href="#proof">Proof</a></li><li><a href="#support">Support</a></li>
     <li><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="nav-cta" target="_blank">💰 Sell Now</a></li>
   </ul>
-  <div class="hamburger" id="ham" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </div>
+  <div class="hamburger" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </nav>
 
-<!-- HERO -->
 <div id="home">
-  <div class="hero-banner">
-    <img src="https://i.ibb.co/HfjkBcvQ/x.jpg" alt="OnePay Banner">
-  </div>
-
-  <div class="ticker-wrap">
-    <div class="ticker">
-      <span>⚡ USDT → INR Instant Conversion</span>
-      <span class="hl">💰 Best Market Rate Guaranteed</span>
-      <span>✅ Instant Bank Transfer</span>
-      <span class="hl">🔒 100% Secure &amp; Verified Platform</span>
-      <span>📈 Daily Profit Opportunity</span>
-      <span class="hl">🚀 Join 10,000+ Smart Traders</span>
-      <span>⚡ USDT → INR Instant Conversion</span>
-      <span class="hl">💰 Best Market Rate Guaranteed</span>
-      <span>✅ Instant Bank Transfer</span>
-      <span class="hl">🔒 100% Secure &amp; Verified Platform</span>
-      <span>📈 Daily Profit Opportunity</span>
-      <span class="hl">🚀 Join 10,000+ Smart Traders</span>
-    </div>
-  </div>
+  <div class="hero-banner"><img src="https://i.ibb.co/HfjkBcvQ/x.jpg" alt="OnePay Banner"></div>
+  <div class="ticker-wrap"><div class="ticker"><span>⚡ USDT → INR Instant Conversion</span><span class="hl">💰 Best Market Rate Guaranteed</span><span>✅ Instant Bank Transfer</span><span class="hl">🔒 100% Secure &amp; Verified Platform</span><span>📈 Daily Profit Opportunity</span><span class="hl">🚀 Join 10,000+ Smart Traders</span><span>⚡ USDT → INR Instant Conversion</span><span class="hl">💰 Best Market Rate Guaranteed</span><span>✅ Instant Bank Transfer</span><span class="hl">🔒 100% Secure &amp; Verified Platform</span><span>📈 Daily Profit Opportunity</span><span class="hl">🚀 Join 10,000+ Smart Traders</span></div></div>
 
   <div class="hero-text fade-up">
     <div class="hero-badge">🇮🇳 India's #1 USDT Exchange Platform</div>
@@ -300,6 +286,18 @@ footer{position:relative;z-index:1;background:var(--text);color:#fff;padding:46p
     <div class="hero-buttons">
       <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank">💰 Abhi Sell Karo</a>
       <a href="https://t.me/OnePay_SO_Easy" class="btn-tg" target="_blank">✈️ Channel Join Karo</a>
+    </div>
+  </div>
+
+  <!-- NEW INVITE CODE SECTION with $5 Bonus & Copy Option -->
+  <div class="stats-row fade-up">
+    <div class="invite-code-block" style="width:100%; max-width:900px; margin:0 auto;">
+      <div class="glow"></div>
+      <div class="invite-header"><span class="badge-free">🔥 LIMITED OFFER 🔥</span><h3>Register with <span class="highlight">My Invite Code</span></h3></div>
+      <p style="font-weight:600; color:var(--text2); font-size:1rem;">🚀 <strong>Use my invite code and get <span style="color:#10b981;">$5 FREE BONUS</span> instantly after your first USDT sell!</strong> 🚀</p>
+      <div class="code-container"><span id="inviteCodeText">IyGZ8v</span><button class="copy-btn" id="copyInviteBtn">📋 Copy Code</button></div>
+      <div class="invite-note"><div class="emoji-big">🎁</div><div>👉 <strong>How to get $5 free?</strong> 1. Register using above link OR manually enter invite code <strong>IyGZ8v</strong> while signing up. 2. Complete any USDT sell min 50 USDT. 3. Receive $5 bonus directly in wallet! Limited period.</div></div>
+      <div style="text-align:center; margin-top:20px;"><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank" style="padding:12px 32px;">✅ Register & Claim $5 Now</a></div>
     </div>
   </div>
 
@@ -314,225 +312,37 @@ footer{position:relative;z-index:1;background:var(--text);color:#fff;padding:46p
 
 <div class="divider"></div>
 
-<!-- ABOUT -->
-<section class="sec" id="about">
-  <div class="fade-up">
-    <div class="sec-tag">About OnePay</div>
-    <h2 class="sec-title">USDT Trading ka <span>Sabse Smart Tarika</span></h2>
-    <p class="sec-desc">OnePay India ka ek premium USDT-to-INR exchange platform hai. Fastest rate par sell karo aur direct bank mein instant amount receive karo. Zero jhanjhat, maximum profit.</p>
-  </div>
-  <div class="about-grid">
-    <div class="about-img-wrap fade-left">
-      <img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="OnePay Trading">
-      <div class="about-badge"><div class="bn">⚡</div><div class="bl">Instant Pay</div></div>
-    </div>
-    <div class="fade-right">
-      <div class="feat-list">
-        <div class="feat"><div class="feat-ico">⚡</div><div><h4>Instant Processing</h4><p>USDT sell hone ke baad turant INR aapke bank account mein. Koi wait nahi, koi queue nahi.</p></div></div>
-        <div class="feat"><div class="feat-ico">📊</div><div><h4>Best Market Rate</h4><p>Hum market ka best aur competitive USDT rate offer karte hain. Aapka profit maximize karna hamari priority.</p></div></div>
-        <div class="feat"><div class="feat-ico">🔒</div><div><h4>100% Secure Platform</h4><p>Advanced encryption se protected. Aapki funds aur personal information guaranteed safe.</p></div></div>
-        <div class="feat"><div class="feat-ico">💎</div><div><h4>No Bank Limit Problem</h4><p>USDT ke zariye trade karein — bank limits ki koi tension nahi. Pura amount ek sath receive.</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- ABOUT (unchanged) -->
+<section class="sec" id="about"><div class="fade-up"><div class="sec-tag">About OnePay</div><h2 class="sec-title">USDT Trading ka <span>Sabse Smart Tarika</span></h2><p class="sec-desc">OnePay India ka ek premium USDT-to-INR exchange platform hai. Fastest rate par sell karo aur direct bank mein instant amount receive karo. Zero jhanjhat, maximum profit.</p></div><div class="about-grid"><div class="about-img-wrap fade-left"><img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="OnePay Trading"><div class="about-badge"><div class="bn">⚡</div><div class="bl">Instant Pay</div></div></div><div class="fade-right"><div class="feat-list"><div class="feat"><div class="feat-ico">⚡</div><div><h4>Instant Processing</h4><p>USDT sell hone ke baad turant INR aapke bank account mein. Koi wait nahi, koi queue nahi.</p></div></div><div class="feat"><div class="feat-ico">📊</div><div><h4>Best Market Rate</h4><p>Hum market ka best aur competitive USDT rate offer karte hain. Aapka profit maximize karna hamari priority.</p></div></div><div class="feat"><div class="feat-ico">🔒</div><div><h4>100% Secure Platform</h4><p>Advanced encryption se protected. Aapki funds aur personal information guaranteed safe.</p></div></div><div class="feat"><div class="feat-ico">💎</div><div><h4>No Bank Limit Problem</h4><p>USDT ke zariye trade karein — bank limits ki koi tension nahi. Pura amount ek sath receive.</p></div></div></div></div></div></section>
 
 <div class="divider"></div>
 
-<!-- HOW IT WORKS -->
-<div class="how-bg" id="how">
-  <div class="how-inner">
-    <div class="fade-up">
-      <div class="sec-tag">Simple Process</div>
-      <h2 class="sec-title" style="color:#fff;">Sirf <span style="-webkit-text-fill-color:#93c5fd;background:none;">3 Easy Steps</span> Mein Karo</h2>
-      <p class="sec-desc">Register karo, USDT sell karo, INR pao — itna simple hai OnePay ka process!</p>
-    </div>
-    <div class="steps fade-up">
-      <div class="step"><div class="step-num">1</div><h4>Register Karo</h4><p>Hamare invite link se OnePay par account banao. Sirf 2 minute — bilkul free, koi hidden charge nahi.</p></div>
-      <div class="step"><div class="step-num">2</div><h4>USDT Sell Karo</h4><p>Platform par live rate check karo aur apna USDT best price par sell order place karo — super easy.</p></div>
-      <div class="step"><div class="step-num">3</div><h4>INR Receive Karo</h4><p>Turant aapke bank account mein pura INR transfer. Zero deduction, full amount — guarantee ke saath.</p></div>
-    </div>
-    <div style="text-align:center;margin-top:44px;" class="fade-up">
-      <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank" style="background:rgba(255,255,255,0.15);border:2px solid rgba(255,255,255,0.4);backdrop-filter:blur(8px);">🚀 Register &amp; Start Now</a>
-    </div>
-  </div>
-</div>
+<!-- HOW IT WORKS, PROFIT, BENEFITS, PROOF, SUPPORT, JOIN, FOOTER (original structure + invite awareness already integrated above) -->
+<div class="how-bg" id="how"><div class="how-inner"><div class="fade-up"><div class="sec-tag">Simple Process</div><h2 class="sec-title" style="color:#fff;">Sirf <span style="-webkit-text-fill-color:#93c5fd;background:none;">3 Easy Steps</span> Mein Karo</h2><p class="sec-desc">Register karo, USDT sell karo, INR pao — itna simple hai OnePay ka process!</p></div><div class="steps fade-up"><div class="step"><div class="step-num">1</div><h4>Register Karo</h4><p>Hamare invite link se OnePay par account banao. Sirf 2 minute — bilkul free, koi hidden charge nahi.</p></div><div class="step"><div class="step-num">2</div><h4>USDT Sell Karo</h4><p>Platform par live rate check karo aur apna USDT best price par sell order place karo — super easy.</p></div><div class="step"><div class="step-num">3</div><h4>INR Receive Karo</h4><p>Turant aapke bank account mein pura INR transfer. Zero deduction, full amount — guarantee ke saath.</p></div></div><div style="text-align:center;margin-top:44px;" class="fade-up"><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank" style="background:rgba(255,255,255,0.15);border:2px solid rgba(255,255,255,0.4);backdrop-filter:blur(8px);">🚀 Register &amp; Start Now</a></div></div></div>
 
-<!-- PROFIT REPORT -->
-<div class="profit-bg" id="profit">
-  <div class="profit-inner">
-    <div class="fade-up">
-      <div class="sec-tag">Real Profit Report</div>
-      <h2 class="sec-title">💰 <span>USDT Trading</span> Profit Report 💰</h2>
-      <p class="sec-desc">Ye ek real user ka actual trade hai. Dekhiye kaise sirf ek simple USDT trade mein ₹700 ka clean profit aaya!</p>
-    </div>
-    <div class="profit-wrap">
-      <div class="profit-card fade-left">
-        <div class="profit-header">📈 Trade Breakdown</div>
-        <div class="profit-row"><span class="p-lbl">Buy Rate</span><span class="p-val">97₹ per USDT</span></div>
-        <div class="profit-row"><span class="p-lbl">USDT Amount</span><span class="p-val">100 USDT</span></div>
-        <div class="profit-row"><span class="p-lbl">➡️ Total Investment</span><span class="p-val r">₹9,700</span></div>
-        <div class="profit-row"><span class="p-lbl">Sell Rate</span><span class="p-val">104₹ per USDT</span></div>
-        <div class="profit-row"><span class="p-lbl">➡️ Total Received</span><span class="p-val g">₹10,400</span></div>
-        <div class="profit-hl">
-          <div class="big">🔥 ₹700 Clean Profit!</div>
-          <div class="lbl">Sirf ek simple trade — zero risk strategy! 🥳</div>
-        </div>
-        <p style="margin-top:16px;font-size:0.82rem;color:var(--muted);line-height:1.7;">📉 Agar sahi time par buy aur sell kiya jaye to USDT trading se bahut achha profit banaya ja sakta hai. Sahi platform, sahi rate — yahi hai success ka formula! 🥳🥳</p>
-        <div style="margin-top:22px;text-align:center;">
-          <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank">💰 Abhi Shuru Karo</a>
-        </div>
-      </div>
-      <div class="profit-img fade-right">
-        <img src="https://i.ibb.co/F4rRGVmp/x.jpg" alt="Profit Proof">
-      </div>
-    </div>
-  </div>
-</div>
+<div class="profit-bg" id="profit"><div class="profit-inner"><div class="fade-up"><div class="sec-tag">Real Profit Report</div><h2 class="sec-title">💰 <span>USDT Trading</span> Profit Report 💰</h2><p class="sec-desc">Ye ek real user ka actual trade hai. Dekhiye kaise sirf ek simple USDT trade mein ₹700 ka clean profit aaya!</p></div><div class="profit-wrap"><div class="profit-card fade-left"><div class="profit-header">📈 Trade Breakdown</div><div class="profit-row"><span class="p-lbl">Buy Rate</span><span class="p-val">97₹ per USDT</span></div><div class="profit-row"><span class="p-lbl">USDT Amount</span><span class="p-val">100 USDT</span></div><div class="profit-row"><span class="p-lbl">➡️ Total Investment</span><span class="p-val r">₹9,700</span></div><div class="profit-row"><span class="p-lbl">Sell Rate</span><span class="p-val">104₹ per USDT</span></div><div class="profit-row"><span class="p-lbl">➡️ Total Received</span><span class="p-val g">₹10,400</span></div><div class="profit-hl"><div class="big">🔥 ₹700 Clean Profit!</div><div class="lbl">Sirf ek simple trade — zero risk strategy! 🥳</div></div><p style="margin-top:16px;font-size:0.82rem;color:var(--muted);line-height:1.7;">📉 Agar sahi time par buy aur sell kiya jaye to USDT trading se bahut achha profit banaya ja sakta hai. Sahi platform, sahi rate — yahi hai success ka formula! 🥳🥳</p><div style="margin-top:22px;text-align:center;"><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank">💰 Abhi Shuru Karo</a></div></div><div class="profit-img fade-right"><img src="https://i.ibb.co/F4rRGVmp/x.jpg" alt="Profit Proof"></div></div></div></div>
 
 <div class="divider"></div>
-
-<!-- BENEFITS -->
-<section class="sec" id="benefits">
-  <div class="fade-up">
-    <div class="sec-tag">Why USDT?</div>
-    <h2 class="sec-title">🔮 USDT Mein Kaam Karne ka <span>Fayda Samjho</span> 👇</h2>
-    <p class="sec-desc">Ye wajahaat hain ki smart traders traditional banking ki jagah USDT prefer karte hain.</p>
-  </div>
-  <div class="benefits-grid fade-up">
-    <div class="ben-card"><div class="ben-ico">⚡</div><h3>Selling Bahut Fast</h3><p>USDT sell karne mein sirf minutes lagte hain. Koi queue nahi, koi delay nahi — instant transaction guaranteed.</p></div>
-    <div class="ben-card"><div class="ben-ico">🚫</div><h3>Bank Debit Se Azaad</h3><p>Bank mein baar-baar debit transaction nahi hota. Clean bank history aur koi unwanted alerts nahi.</p></div>
-    <div class="ben-card"><div class="ben-ico">💰</div><h3>Pura Amount Ek Sath</h3><p>Chahe kitna bhi USDT ho — pura amount ek hi transaction mein sell. Koi portion nahi karna padta.</p></div>
-    <div class="ben-card"><div class="ben-ico">😎</div><h3>No Bank Limit Tension</h3><p>Daily ya monthly bank limits ki bilkul parwah nahi. Bade amounts bhi bina kisi problem ke sell karo.</p></div>
-    <div class="ben-card"><div class="ben-ico">🔝</div><h3>Smart Earning Formula</h3><p>Rate difference se profit banana — modern traders ka proven formula. Buy low, sell high on OnePay!</p></div>
-    <div class="ben-card"><div class="ben-ico">🛡️</div><h3>Verified &amp; Trusted</h3><p>OnePay ek verified platform hai. Thousands of satisfied users daily yahan confidently trade karte hain.</p></div>
-  </div>
-  <div class="smart-banner fade-up">
-    <p>👉 <strong>Isliye smart log USDT use karke fast aur smooth earning karte hain</strong> 🔝<br>Aaj hi join karo aur apna pehla USDT OnePay par sell karo!</p>
-    <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-wht" target="_blank">Start Now →</a>
-  </div>
-</section>
+<section class="sec" id="benefits"><div class="fade-up"><div class="sec-tag">Why USDT?</div><h2 class="sec-title">🔮 USDT Mein Kaam Karne ka <span>Fayda Samjho</span> 👇</h2><p class="sec-desc">Ye wajahaat hain ki smart traders traditional banking ki jagah USDT prefer karte hain.</p></div><div class="benefits-grid fade-up"><div class="ben-card"><div class="ben-ico">⚡</div><h3>Selling Bahut Fast</h3><p>USDT sell karne mein sirf minutes lagte hain. Koi queue nahi, koi delay nahi — instant transaction guaranteed.</p></div><div class="ben-card"><div class="ben-ico">🚫</div><h3>Bank Debit Se Azaad</h3><p>Bank mein baar-baar debit transaction nahi hota. Clean bank history aur koi unwanted alerts nahi.</p></div><div class="ben-card"><div class="ben-ico">💰</div><h3>Pura Amount Ek Sath</h3><p>Chahe kitna bhi USDT ho — pura amount ek hi transaction mein sell. Koi portion nahi karna padta.</p></div><div class="ben-card"><div class="ben-ico">😎</div><h3>No Bank Limit Tension</h3><p>Daily ya monthly bank limits ki bilkul parwah nahi. Bade amounts bhi bina kisi problem ke sell karo.</p></div><div class="ben-card"><div class="ben-ico">🔝</div><h3>Smart Earning Formula</h3><p>Rate difference se profit banana — modern traders ka proven formula. Buy low, sell high on OnePay!</p></div><div class="ben-card"><div class="ben-ico">🛡️</div><h3>Verified &amp; Trusted</h3><p>OnePay ek verified platform hai. Thousands of satisfied users daily yahan confidently trade karte hain.</p></div></div><div class="smart-banner fade-up"><p>👉 <strong>Isliye smart log USDT use karke fast aur smooth earning karte hain</strong> 🔝<br>Aaj hi join karo aur apna pehla USDT OnePay par sell karo!</p><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-wht" target="_blank">Start Now →</a></div></section>
 
 <div class="divider"></div>
-
-<!-- PROOF -->
-<section class="sec" id="proof">
-  <div class="fade-up">
-    <div class="sec-tag">Real Proof</div>
-    <h2 class="sec-title">✅ Real <span>Payment Proofs</span></h2>
-    <p class="sec-desc">Ye koi fake claim nahi — ye actual screenshots aur payment receipts hain hamare verified users ki.</p>
-  </div>
-  <div class="proof-intro">
-    <div class="proof-txt fade-left">
-      <h3>🔮 USDT Benefits — Quick Recap</h3>
-      <ul class="proof-list">
-        <li><span class="ico">✅</span> Selling bahut fast hoti hai ⚡️</li>
-        <li><span class="ico">✅</span> Bank mein baar-baar debit transaction nahi hota 🚫</li>
-        <li><span class="ico">✅</span> Pura amount ek sath sell ho jata hai 💰</li>
-        <li><span class="ico">✅</span> Bank limit ki koi tension nahi rehti 😎</li>
-        <li><span class="ico">🔝</span> Smart log USDT use karke fast aur smooth earning karte hain!</li>
-      </ul>
-    </div>
-    <div class="proof-img-r fade-right">
-      <img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="Platform Screenshot">
-    </div>
-  </div>
-  <div class="proof-grid fade-up">
-    <div class="proof-card"><img src="https://i.ibb.co/N6r2ZS63/x.jpg" alt="Payment Proof"><div class="ov"><span>✅ Payment Proof</span></div></div>
-    <div class="proof-card"><img src="https://i.ibb.co/F4rRGVmp/x.jpg" alt="Trade Proof"><div class="ov"><span>📈 Trade Proof</span></div></div>
-    <div class="proof-card"><img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="User Proof"><div class="ov"><span>👤 User Proof</span></div></div>
-  </div>
-</section>
+<section class="sec" id="proof"><div class="fade-up"><div class="sec-tag">Real Proof</div><h2 class="sec-title">✅ Real <span>Payment Proofs</span></h2><p class="sec-desc">Ye koi fake claim nahi — ye actual screenshots aur payment receipts hain hamare verified users ki.</p></div><div class="proof-intro"><div class="proof-txt fade-left"><h3>🔮 USDT Benefits — Quick Recap</h3><ul class="proof-list"><li><span class="ico">✅</span> Selling bahut fast hoti hai ⚡️</li><li><span class="ico">✅</span> Bank mein baar-baar debit transaction nahi hota 🚫</li><li><span class="ico">✅</span> Pura amount ek sath sell ho jata hai 💰</li><li><span class="ico">✅</span> Bank limit ki koi tension nahi rehti 😎</li><li><span class="ico">🔝</span> Smart log USDT use karke fast aur smooth earning karte hain!</li></ul></div><div class="proof-img-r fade-right"><img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="Platform Screenshot"></div></div><div class="proof-grid fade-up"><div class="proof-card"><img src="https://i.ibb.co/N6r2ZS63/x.jpg" alt="Payment Proof"><div class="ov"><span>✅ Payment Proof</span></div></div><div class="proof-card"><img src="https://i.ibb.co/F4rRGVmp/x.jpg" alt="Trade Proof"><div class="ov"><span>📈 Trade Proof</span></div></div><div class="proof-card"><img src="https://i.ibb.co/LXg67f7y/x.jpg" alt="User Proof"><div class="ov"><span>👤 User Proof</span></div></div></div></section>
 
 <div class="divider"></div>
+<div class="support-bg" id="support"><div class="support-inner"><div class="fade-up"><div class="sec-tag">Support &amp; Community</div><h2 class="sec-title" style="color:#fff;">Hum Hain <span style="-webkit-text-fill-color:#93c5fd;background:none;">Har Qadam Par</span></h2><p class="sec-desc" style="color:#bfdbfe;">Koi bhi sawaal ho, koi bhi problem ho — hamare support team aur community se seedha connect karo.</p></div><div class="support-grid fade-up"><div class="sup-card"><div class="sup-ico">💬</div><h3>Personal Support</h3><p>Direct Telegram par hamare support expert se baat karo. Aapki har problem ka fast solution milega — 24/7 available.</p><a href="https://t.me/Hiii_AMAN" class="sup-link" target="_blank">✈️ @Hiii_AMAN se Contact Karo</a></div><div class="sup-card"><div class="sup-ico">📢</div><h3>Official Channel</h3><p>OnePay ke official Telegram channel ko join karo — daily updates, best rates, tips aur special offers pao!</p><a href="https://t.me/OnePay_SO_Easy" class="sup-link tg" target="_blank">✈️ Join OnePay Channel</a></div></div></div></div>
 
-<!-- SUPPORT -->
-<div class="support-bg" id="support">
-  <div class="support-inner">
-    <div class="fade-up">
-      <div class="sec-tag">Support &amp; Community</div>
-      <h2 class="sec-title" style="color:#fff;">Hum Hain <span style="-webkit-text-fill-color:#93c5fd;background:none;">Har Qadam Par</span></h2>
-      <p class="sec-desc" style="color:#bfdbfe;">Koi bhi sawaal ho, koi bhi problem ho — hamare support team aur community se seedha connect karo.</p>
-    </div>
-    <div class="support-grid fade-up">
-      <div class="sup-card">
-        <div class="sup-ico">💬</div>
-        <h3>Personal Support</h3>
-        <p>Direct Telegram par hamare support expert se baat karo. Aapki har problem ka fast solution milega — 24/7 available.</p>
-        <a href="https://t.me/Hiii_AMAN" class="sup-link" target="_blank">✈️ @Hiii_AMAN se Contact Karo</a>
-      </div>
-      <div class="sup-card">
-        <div class="sup-ico">📢</div>
-        <h3>Official Channel</h3>
-        <p>OnePay ke official Telegram channel ko join karo — daily updates, best rates, tips aur special offers pao!</p>
-        <a href="https://t.me/OnePay_SO_Easy" class="sup-link tg" target="_blank">✈️ Join OnePay Channel</a>
-      </div>
-    </div>
-  </div>
-</div>
+<div id="join"><div class="sec-tag" style="margin-bottom:16px;display:inline-block;">🚀 Get Started Today</div><h2>Aaj Hi Start Karo<br>Apni USDT Trading Journey!</h2><p>Hazaron smart traders pehle se hi OnePay par best rate mein USDT sell karke daily profit kama rahe hain. Aap kab join karoge? 💸</p><div class="cta-btns"><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank" style="font-size:1.08rem;padding:17px 40px;">💰 Sell USDT Now</a><a href="https://t.me/OnePay_SO_Easy" class="btn-tg" target="_blank" style="font-size:1.08rem;padding:17px 40px;">✈️ Channel Join Karo</a></div></div>
 
-<!-- JOIN CTA -->
-<div id="join">
-  <div class="sec-tag" style="margin-bottom:16px;display:inline-block;">🚀 Get Started Today</div>
-  <h2>Aaj Hi Start Karo<br>Apni USDT Trading Journey!</h2>
-  <p>Hazaron smart traders pehle se hi OnePay par best rate mein USDT sell karke daily profit kama rahe hain. Aap kab join karoge? 💸</p>
-  <div class="cta-btns">
-    <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="btn-blue" target="_blank" style="font-size:1.08rem;padding:17px 40px;">💰 Sell USDT Now</a>
-    <a href="https://t.me/OnePay_SO_Easy" class="btn-tg" target="_blank" style="font-size:1.08rem;padding:17px 40px;">✈️ Channel Join Karo</a>
-  </div>
-</div>
+<footer><div class="footer-inner"><div class="footer-brand"><img src="https://i.ibb.co/99sczMNx/x.jpg" alt="OnePay Logo"><p>India's fastest &amp; most trusted USDT to INR exchange. Best rates, instant payments, zero hassle.</p></div><div class="fcol"><h4>Navigation</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#how">How It Works</a></li><li><a href="#profit">Profit Report</a></li></ul></div><div class="fcol"><h4>More</h4><ul><li><a href="#benefits">Benefits</a></li><li><a href="#proof">Proof</a></li><li><a href="#support">Support</a></li><li><a href="https://land.onexx.top?inviteCode=IyGZ8v" target="_blank">Sell USDT</a></li></ul></div><div class="fcol"><h4>Connect</h4><ul><li><a href="https://t.me/OnePay_SO_Easy" target="_blank">✈️ Official Channel</a></li><li><a href="https://t.me/Hiii_AMAN" target="_blank">💬 @Hiii_AMAN Support</a></li><li><a href="https://t.me/onepay_supports" target="_blank">🛟 Support Group</a></li></ul></div></div><div class="footer-btm"><p>© 2024 OnePay — USDT to INR Exchange Platform. All rights reserved.</p><p>⚠️ Crypto trading involves risk. Trade responsibly.</p></div></footer>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <img src="https://i.ibb.co/99sczMNx/x.jpg" alt="OnePay Logo">
-      <p>India's fastest &amp; most trusted USDT to INR exchange. Best rates, instant payments, zero hassle.</p>
-    </div>
-    <div class="fcol">
-      <h4>Navigation</h4>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#how">How It Works</a></li>
-        <li><a href="#profit">Profit Report</a></li>
-      </ul>
-    </div>
-    <div class="fcol">
-      <h4>More</h4>
-      <ul>
-        <li><a href="#benefits">Benefits</a></li>
-        <li><a href="#proof">Proof</a></li>
-        <li><a href="#support">Support</a></li>
-        <li><a href="https://land.onexx.top?inviteCode=IyGZ8v" target="_blank">Sell USDT</a></li>
-      </ul>
-    </div>
-    <div class="fcol">
-      <h4>Connect</h4>
-      <ul>
-        <li><a href="https://t.me/OnePay_SO_Easy" target="_blank">✈️ Official Channel</a></li>
-        <li><a href="https://t.me/Hiii_AMAN" target="_blank">💬 @Hiii_AMAN Support</a></li>
-        <li><a href="https://t.me/onepay_supports" target="_blank">🛟 Support Group</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-btm">
-    <p>© 2024 OnePay — USDT to INR Exchange Platform. All rights reserved.</p>
-    <p>⚠️ Crypto trading involves risk. Trade responsibly.</p>
-  </div>
-</footer>
-
-<!-- FLOATING BUTTONS -->
-<div class="float-btns">
-  <a href="https://t.me/Hiii_AMAN" class="f-tg" target="_blank">💬 Support</a>
-  <a href="https://land.onexx.top?inviteCode=IyGZ8v" class="f-sell" target="_blank">💰 Sell Now</a>
-</div>
+<div class="float-btns"><a href="https://t.me/Hiii_AMAN" class="f-tg" target="_blank">💬 Support</a><a href="https://land.onexx.top?inviteCode=IyGZ8v" class="f-sell" target="_blank">💰 Sell Now</a></div>
 
 <script>
 function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
 document.querySelectorAll('.nav-links a').forEach(a=>{a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open'));});
 const io=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');});},{threshold:0.1});
 document.querySelectorAll('.fade-up,.fade-left,.fade-right').forEach((el,i)=>{el.style.transitionDelay=(i%5)*0.07+'s';io.observe(el);});
+document.getElementById('copyInviteBtn')?.addEventListener('click',function(){const code='IyGZ8v';navigator.clipboard.writeText(code).then(()=>{const original=this.innerText;this.innerText='✅ Copied!';setTimeout(()=>{this.innerText=original;},1800);});});
 </script>
 </body>
 </html>
